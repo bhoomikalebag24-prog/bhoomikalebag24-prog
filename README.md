@@ -2,8 +2,7 @@
 
 🎓 **Computer Science Student**  
 💻 Passionate about **Web Development, AI & Computer Vision**  
-🎨 Also exploring **UI Design & Creativity** through my page [@blushboard](https://www.instagram.com/blushboard/)  
-
+🎨 Also exploring **Art & Design** through my creative page [@_art_of_arts_2623](https://www.instagram.com/_art_of_arts_2623/)  
 ---
 
 ## 🧠 About Me
